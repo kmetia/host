@@ -1,9 +1,9 @@
-(ns kmet.libs.test-concurrent
-  "kmet.libs.concurrent — the extension-safe spawn/or-signal primitives, the
+(ns kmet.host.test-concurrent
+  "kmet.host.concurrent — the extension-safe spawn/or-signal primitives, the
    hand-off queue a blocking reader fills, and monotonic-ms, the clock every
    timeout, backoff and idle reaper measures with."
   (:require [clojure.test :refer [deftest is testing]]
-            [kmet.libs.concurrent :as concurrent]))
+            [kmet.host.concurrent :as concurrent]))
 
 (deftest monotonic-ms-measures-elapsed-time
   (let [t0 (concurrent/monotonic-ms)]

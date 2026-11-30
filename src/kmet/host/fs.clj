@@ -1,4 +1,4 @@
-(ns kmet.libs.fs
+(ns kmet.host.fs
   "Durable file writes for the app's state files: in-place UTF-8 writes and
    an atomic publish (temp file + rename), both retried briefly against
    Windows real-time AV, which opens a freshly written file to inspect it

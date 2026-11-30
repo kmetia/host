@@ -1,8 +1,8 @@
-(ns kmet.libs.test-fs
+(ns kmet.host.test-fs
   (:require [clojure.test :as t]
             [clojure.string :as str]
             [babashka.fs :as fs]
-            [kmet.libs.fs :as kfs]))
+            [kmet.host.fs :as kfs]))
 
 (defn- test-dir []
   (str "target/test-libs-fs-" (System/currentTimeMillis) "-" (rand-int 100000)))

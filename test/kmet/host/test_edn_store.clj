@@ -1,10 +1,10 @@
-(ns kmet.libs.test-edn-store
+(ns kmet.host.test-edn-store
   (:require [clojure.test :as t :refer [deftest is testing]]
             [clojure.edn :as edn]
             [clojure.string :as str]
             [babashka.fs :as fs]
-            [kmet.libs.edn-store :as eds]
-            [kmet.libs.concurrent :as concurrent]))
+            [kmet.host.edn-store :as eds]
+            [kmet.host.concurrent :as concurrent]))
 
 ;; ─── expand-path ───────────────────────────────────────────────────────────
 

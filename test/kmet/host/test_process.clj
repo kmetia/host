@@ -1,4 +1,4 @@
-(ns kmet.libs.test-process
+(ns kmet.host.test-process
   "kill-process-tree! must take the whole tree, not just the direct child:
    the descendant's delayed side effect proves it — it runs after the
    parent is already gone, so a direct-child-only kill leaves the marker
@@ -8,8 +8,8 @@
             [babashka.process :as proc]
             [clojure.java.io :as io]
             [clojure.test :as t]
-            [kmet.libs.concurrent :as concurrent]
-            [kmet.libs.process :as process]
+            [kmet.host.concurrent :as concurrent]
+            [kmet.host.process :as process]
             [kmet.test-tmp :as test-tmp]))
 
 (defn- temp-dir []

@@ -1,11 +1,11 @@
-(ns kmet.libs.edn-store
+(ns kmet.host.edn-store
   "EDN settings and credential store primitives: pretty-printing, deep merge,
    path expansion, text-surgery persistence, and lenient read/write/update
-   under a file lock. File locking and durable writes live in kmet.libs.fs."
+   under a file lock. File locking and durable writes live in kmet.host.fs."
   (:require [clojure.edn :as edn]
             [clojure.string :as str]
             [babashka.fs :as fs]
-            [kmet.libs.fs :as durable]))
+            [kmet.host.fs :as durable]))
 
 ;; ─── Path expansion ────────────────────────────────────────────────────────
 

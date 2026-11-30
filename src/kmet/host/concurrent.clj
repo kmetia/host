@@ -1,4 +1,4 @@
-(ns kmet.libs.concurrent
+(ns kmet.host.concurrent
   "Small concurrency primitives shared across layers:
 
    - `spawn` — the extension-SCI daemon-thread replacement for `future`
@@ -23,7 +23,7 @@
    - host: `babashka` embeds `sci` + injects `future` via `:namespaces`
    - extensions: second `sci` context built by `kmet.app.extensions.core` —
      only `slurp`/`spit`/`file-seq` from `clojure.core` plus the shared
-     `kmet.tui.*` / `kmet.libs.*` layers are injected; `future` is
+     `kmet.tui.*` / `kmet.host.*` / `kmet.net.*` layers are injected; `future` is
      deliberately omitted.
 
    Whitelisting `future` would pull in an implicit `Executor`, make

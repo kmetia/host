@@ -1,4 +1,4 @@
-(ns kmet.libs.process
+(ns kmet.host.process
   "Process tree management: collect descendants, kill a process tree,
    suspend the process group for shell job control, and a pid registry for
    cleanup on shutdown. No project dependencies — mirrors the tree-kill
