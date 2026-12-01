@@ -1,0 +1,12 @@
+{:paths ["src" "test"]
+ :tasks
+ {test {:doc "Run the host suite"
+        :task (let [run-tests (requiring-resolve 'clojure.test/run-tests)
+                    nss '[kmet.host.test-concurrent
+                          kmet.host.test-edn-store
+                          kmet.host.test-fs
+                          kmet.host.test-process]]
+                (doseq [ns-sym nss] (require ns-sym))
+                (let [{:keys [fail error]} (apply run-tests nss)]
+                  (when (pos? (+ fail error))
+                    (System/exit 1))))}}}

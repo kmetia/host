@@ -10,7 +10,7 @@
             [clojure.test :as t]
             [kmet.host.concurrent :as concurrent]
             [kmet.host.process :as process]
-            [kmet.test-tmp :as test-tmp]))
+            [kmet.host.test-tmp :as test-tmp]))
 
 (defn- temp-dir []
   (let [dir (str (fs/absolutize (test-tmp/temp-dir! "test-process-")))]
