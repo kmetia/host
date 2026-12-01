@@ -2,7 +2,7 @@
  ;; The portable host floor. babashka.fs and babashka.process are runtime
  ;; dependencies on the JVM; babashka bundles them and Jolt vendors them.
  :deps {babashka/fs {:mvn/version "0.5.34"}
-        babashka/process {:mvn/version "0.6.25"}}
+        babashka/process {:mvn/version "0.6.26"}}
  :aliases
  {:test {:extra-paths ["test"]
          :extra-deps
