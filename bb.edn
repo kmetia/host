@@ -1,4 +1,6 @@
 {:paths ["src" "test"]
+ :deps {org.babashka/sci {:git/url "https://github.com/yogthos/sci.git"
+                            :git/sha "1295142fc29f206dd2747963548ba038077d9205"}}
  :tasks
  {test {:doc "Run the host suite"
         :task (let [run-tests (requiring-resolve 'clojure.test/run-tests)
