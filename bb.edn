@@ -5,7 +5,9 @@
                     nss '[kmet.host.test-concurrent
                           kmet.host.test-edn-store
                           kmet.host.test-fs
-                          kmet.host.test-process]]
+                          kmet.host.test-process
+                          kmet.host.test-self-contained
+                          kmet.host.test-time-boundary]]
                 (doseq [ns-sym nss] (require ns-sym))
                 (let [{:keys [fail error]} (apply run-tests nss)]
                   (when (pos? (+ fail error))
