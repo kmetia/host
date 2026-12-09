@@ -59,7 +59,7 @@
                               ["sh" "parent.sh" marker started])
                             {:dir dir :out :discard :err :discard})]
         (reset! spawned p)
-        (let [pid (process/process-pid p)]
+        (let [pid (proc/pid p)]
           (t/is (some? pid) "the spawned shell exposes its pid")
           ;; wait for the descendant to exist, so the kill cannot race the
           ;; tree's creation and pass vacuously

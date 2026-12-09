@@ -89,15 +89,6 @@
           @(proc/process ["kill" "-9" (str p)] {:out :discard :err :discard})
           (catch Exception _e nil))))))
 
-(defn process-pid
-  "The pid of a babashka process map, or nil. The process record has no
-   :pid key, and .pid is not callable from extension sci contexts — this
-   host-side accessor is the shared seam."
-  [p]
-  (try
-    (-> p :proc .pid)
-    (catch Exception _ nil)))
-
 (defn suspend-to-background!
   "Stop this process group with SIGTSTP (the job-control stop Ctrl+Z means
    in a shell) and block the calling thread until the shell resumes it —
